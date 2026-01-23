@@ -9,7 +9,7 @@
 ---
 
 ## About Me 🌐
-PhD (Dr. phil.) | Data Analyst / Machine Learning Trainee with hands-on experience in applied data analysis, clustering, dimensionality reduction, and statistical methods.
+PhD (Dr. phil.) | Data Analyst / Machine Learning Enthusiast with hands-on experience in applied data analysis, clustering, dimensionality reduction, and statistical methods.
 Actively applies Python-based analytical techniques in empirical social research, combining a PhD-level research background with practical data analytics.
 
 ---
